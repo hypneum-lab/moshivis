@@ -245,3 +245,7 @@ If you use MoshiVis in your research, please cite our work:
 [moshi-arxiv]: https://arxiv.org/abs/2410.00037
 [moshi-github]: https://github.com/kyutai-labs/moshi/tree/main?tab=readme-ov-file#models
 [talk-to-moshivis]: https://vis.moshi.chat
+
+## Agent handoff
+
+See [the project-specific handoff note](docs/agent-handoff-2026-12-27.md) for the next agent.
