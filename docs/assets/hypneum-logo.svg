@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-labelledby="name">
+  <title id="name">MoshiVis fork · Hypneum Lab</title>
+  <rect width="128" height="128" rx="30" fill="#142e52"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 64Q64 -8 112 64Q64 136 16 64Z" stroke="#f7fbff" stroke-width="9"/>
+    <path d="M47 58V70M64 46V82M81 58V70" stroke="#84d9ff" stroke-width="9"/>
+  </g>
+</svg>
