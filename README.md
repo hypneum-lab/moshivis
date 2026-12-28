@@ -246,6 +246,12 @@ If you use MoshiVis in your research, please cite our work:
 [moshi-github]: https://github.com/kyutai-labs/moshi/tree/main?tab=readme-ov-file#models
 [talk-to-moshivis]: https://vis.moshi.chat
 
-## Agent handoff
+![Inference comparison · Image input / Spoken input. Keep inputs and model settings fixed when comparing backends.](docs/assets/hypneum-overview.svg)
 
-See [the project-specific handoff note](docs/agent-handoff-2026-12-27.md) for the next agent.
+[Compare backends in the Hypneum fork](docs/agent-handoff-2026-12-27.md)
+
+## Hypneum Lab fork
+
+The [fork notes](docs/hypneum-notes.md) describe the local reading of
+MoshiVis. The [inference checklist](docs/agent-handoff-2026-12-27.md)
+covers backend comparisons in this fork.
